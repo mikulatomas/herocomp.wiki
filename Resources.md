@@ -1,4 +1,3 @@
-# Resources
 ## General
 * https://www.tutorialspoint.com/compiler_design/index.htm
 
